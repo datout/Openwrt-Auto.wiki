@@ -8,6 +8,7 @@
 ./scripts/feeds update -a
 ./scripts/feeds install -a -f
 
+```
 ## 2) 只改了 seed/diy 但编译结果没变化
 
 - 可能被缓存命中了旧产物
